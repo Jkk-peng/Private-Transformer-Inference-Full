@@ -1,0 +1,58 @@
+comparison,metric,before,after,speedup_before_over_after,reduction_pct
+HE 图优化 vs 优化前,total_s,nan,nan,nan,nan
+HE 图优化 vs 优化前,online_est_s,nan,nan,nan,nan
+HE 图优化 vs 优化前,offline_reusable_s,0,0,nan,nan
+HE 图优化 vs 优化前,conversion_total_s,0.0,0.0,nan,nan
+HE 图优化 vs 优化前,conversion_active_minparty_s,0.0,0.0,nan,nan
+HE 图优化 vs 优化前,conversion_sync_wait_proxy_s,0.0,0.0,nan,nan
+HE 图优化 vs 优化前,mpc_to_he_s,0.0,0.0,nan,nan
+HE 图优化 vs 优化前,he_to_mpc_s,0.0,0.0,nan,nan
+HE 图优化 vs 优化前,he_core_online_s,0.0,0.0,nan,nan
+HE 图优化 vs 优化前,mpc_online_s,0.0,0.0,nan,nan
+HE 图优化 vs 优化前,max_party_rss_gib,nan,nan,nan,nan
+HE 图优化 vs 优化前,comm_gib,nan,nan,nan,nan
+HE 图优化 vs 优化前,rmse_vs_matching_plain,nan,nan,nan,nan
+HE 图优化 vs 优化前,max_abs_vs_matching_plain,nan,nan,nan,nan
+HE 图优化 vs 优化前,raw_conversion_total_s,0.0,0.0,nan,nan
+HE 图优化 vs 优化前,raw_he_core_online_s,0.0,0.0,nan,nan
+HE 图优化 vs 优化前,raw_mpc_online_s,0.0,0.0,nan,nan
+HE 图优化 vs 优化前,raw_diagnostic_timer_sum_s,0.0,0.0,nan,nan
+HE 图优化 vs 优化前,raw_timer_overcount_vs_online_s,nan,nan,nan,nan
+HE 图+degree 优化 vs 优化前,total_s,nan,nan,nan,nan
+HE 图+degree 优化 vs 优化前,online_est_s,nan,nan,nan,nan
+HE 图+degree 优化 vs 优化前,offline_reusable_s,0,0,nan,nan
+HE 图+degree 优化 vs 优化前,conversion_total_s,0.0,0.0,nan,nan
+HE 图+degree 优化 vs 优化前,conversion_active_minparty_s,0.0,0.0,nan,nan
+HE 图+degree 优化 vs 优化前,conversion_sync_wait_proxy_s,0.0,0.0,nan,nan
+HE 图+degree 优化 vs 优化前,mpc_to_he_s,0.0,0.0,nan,nan
+HE 图+degree 优化 vs 优化前,he_to_mpc_s,0.0,0.0,nan,nan
+HE 图+degree 优化 vs 优化前,he_core_online_s,0.0,0.0,nan,nan
+HE 图+degree 优化 vs 优化前,mpc_online_s,0.0,0.0,nan,nan
+HE 图+degree 优化 vs 优化前,max_party_rss_gib,nan,nan,nan,nan
+HE 图+degree 优化 vs 优化前,comm_gib,nan,nan,nan,nan
+HE 图+degree 优化 vs 优化前,rmse_vs_matching_plain,nan,nan,nan,nan
+HE 图+degree 优化 vs 优化前,max_abs_vs_matching_plain,nan,nan,nan,nan
+HE 图+degree 优化 vs 优化前,raw_conversion_total_s,0.0,0.0,nan,nan
+HE 图+degree 优化 vs 优化前,raw_he_core_online_s,0.0,0.0,nan,nan
+HE 图+degree 优化 vs 优化前,raw_mpc_online_s,0.0,0.0,nan,nan
+HE 图+degree 优化 vs 优化前,raw_diagnostic_timer_sum_s,0.0,0.0,nan,nan
+HE 图+degree 优化 vs 优化前,raw_timer_overcount_vs_online_s,nan,nan,nan,nan
+degree 优化增量 vs HE 图优化,total_s,nan,nan,nan,nan
+degree 优化增量 vs HE 图优化,online_est_s,nan,nan,nan,nan
+degree 优化增量 vs HE 图优化,offline_reusable_s,0,0,nan,nan
+degree 优化增量 vs HE 图优化,conversion_total_s,0.0,0.0,nan,nan
+degree 优化增量 vs HE 图优化,conversion_active_minparty_s,0.0,0.0,nan,nan
+degree 优化增量 vs HE 图优化,conversion_sync_wait_proxy_s,0.0,0.0,nan,nan
+degree 优化增量 vs HE 图优化,mpc_to_he_s,0.0,0.0,nan,nan
+degree 优化增量 vs HE 图优化,he_to_mpc_s,0.0,0.0,nan,nan
+degree 优化增量 vs HE 图优化,he_core_online_s,0.0,0.0,nan,nan
+degree 优化增量 vs HE 图优化,mpc_online_s,0.0,0.0,nan,nan
+degree 优化增量 vs HE 图优化,max_party_rss_gib,nan,nan,nan,nan
+degree 优化增量 vs HE 图优化,comm_gib,nan,nan,nan,nan
+degree 优化增量 vs HE 图优化,rmse_vs_matching_plain,nan,nan,nan,nan
+degree 优化增量 vs HE 图优化,max_abs_vs_matching_plain,nan,nan,nan,nan
+degree 优化增量 vs HE 图优化,raw_conversion_total_s,0.0,0.0,nan,nan
+degree 优化增量 vs HE 图优化,raw_he_core_online_s,0.0,0.0,nan,nan
+degree 优化增量 vs HE 图优化,raw_mpc_online_s,0.0,0.0,nan,nan
+degree 优化增量 vs HE 图优化,raw_diagnostic_timer_sum_s,0.0,0.0,nan,nan
+degree 优化增量 vs HE 图优化,raw_timer_overcount_vs_online_s,nan,nan,nan,nan

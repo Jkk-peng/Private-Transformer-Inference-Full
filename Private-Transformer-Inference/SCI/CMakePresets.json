@@ -1,0 +1,29 @@
+{
+    "version": 6,
+    "configurePresets": [
+        {
+            "name": "linux-debug",
+            "generator": "Ninja",
+            "binaryDir": "${sourceDir}/build",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Debug",
+                "CMAKE_EXPORT_COMPILE_COMMANDS": "ON",
+                "CMAKE_INSTALL_PREFIX": "${sourceDir}/build/install",
+                "NO_REVEAL_OUTPUT": "ON",
+                "SEAL_DIR": "${sourceDir}/build/lib/cmake/SEAL-4.1"
+            },
+            "environment": {
+                "CC": "/usr/bin/gcc",
+                "CXX": "/usr/bin/g++"
+            }
+        }
+    ],
+    "buildPresets": [
+        {
+            "name": "linux-debug-build",
+            "configurePreset": "linux-debug",
+            "configuration": "Debug",
+            "jobs": 0
+        }
+    ]
+}

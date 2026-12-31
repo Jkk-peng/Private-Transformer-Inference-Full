@@ -1,0 +1,34 @@
+# Python and test caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.tmp-tests/
+tmp_tests/
+/tmp/
+
+# Local environment and editor state
+.DS_Store
+.env
+.venv/
+venv/
+_sync_metadata/
+/.claude/
+/.vscode/
+
+# Runtime logs and search outputs
+*.log
+output.log
+ppo_step_info.txt
+noise_ppo_step_info*.txt
+pruning_search_log.txt
+/noise_std_table.csv
+/outputs/*
+!/outputs/README.md
+
+# Externally supplied model weights and datasets
+/local_assets/models/*
+!/local_assets/models/.gitkeep
+/local_assets/datasets/*
+!/local_assets/datasets/.gitkeep

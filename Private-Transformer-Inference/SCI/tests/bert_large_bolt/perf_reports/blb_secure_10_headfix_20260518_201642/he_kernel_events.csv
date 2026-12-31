@@ -1,0 +1,289 @@
+event,layer,num_cmul_rescale_chain,num_coeff_masks_no_rescale,num_ct_ct,num_ct_pt,num_rot,sample_id,seconds
+BLB MHP-ALL matmulcc,0,759,0,1024,,1006,0,24.864
+BLB block4 softmax_v_mhp_all,0,520,0,2048,,1342,0,75.3671
+BLB block4 Wo direct,0,,,,9159,9123,0,160.157
+BLB MHP-ALL matmulcc,1,759,0,1024,,1006,0,24.8118
+BLB block4 softmax_v_mhp_all,1,520,0,2048,,1342,0,75.225
+BLB block4 Wo direct,1,,,,9156,9120,0,159.6
+BLB MHP-ALL matmulcc,2,759,0,1024,,1006,0,24.7559
+BLB block4 softmax_v_mhp_all,2,520,0,2048,,1342,0,74.9527
+BLB block4 Wo direct,2,,,,9162,9126,0,158.884
+BLB MHP-ALL matmulcc,3,759,0,1024,,1006,0,24.7956
+BLB block4 softmax_v_mhp_all,3,520,0,2048,,1342,0,75.2648
+BLB block4 Wo direct,3,,,,9161,9125,0,159.455
+BLB MHP-ALL matmulcc,4,759,0,1024,,1006,0,24.848
+BLB block4 softmax_v_mhp_all,4,520,0,2048,,1342,0,75.6262
+BLB block4 Wo direct,4,,,,9172,9136,0,159.857
+BLB MHP-ALL matmulcc,5,759,0,1024,,1006,0,24.7628
+BLB block4 softmax_v_mhp_all,5,520,0,2048,,1342,0,75.1511
+BLB block4 Wo direct,5,,,,9170,9134,0,158.919
+BLB MHP-ALL matmulcc,6,759,0,1024,,1006,0,24.8501
+BLB block4 softmax_v_mhp_all,6,520,0,2048,,1342,0,75.3813
+BLB block4 Wo direct,6,,,,9165,9129,0,159.468
+BLB MHP-ALL matmulcc,7,759,0,1024,,1006,0,24.7752
+BLB block4 softmax_v_mhp_all,7,520,0,2048,,1342,0,75.0815
+BLB block4 Wo direct,7,,,,9161,9125,0,158.967
+BLB MHP-ALL matmulcc,8,759,0,1024,,1006,0,24.8069
+BLB block4 softmax_v_mhp_all,8,520,0,2048,,1342,0,75.3265
+BLB block4 Wo direct,8,,,,9163,9127,0,159.398
+BLB MHP-ALL matmulcc,9,759,0,1024,,1006,0,24.6949
+BLB block4 softmax_v_mhp_all,9,520,0,2048,,1342,0,75.0033
+BLB block4 Wo direct,9,,,,9165,9129,0,159.983
+BLB MHP-ALL matmulcc,10,759,0,1024,,1006,0,24.7227
+BLB block4 softmax_v_mhp_all,10,520,0,2048,,1342,0,75.3748
+BLB block4 Wo direct,10,,,,9163,9127,0,159.279
+BLB MHP-ALL matmulcc,11,759,0,1024,,1006,0,24.7449
+BLB block4 softmax_v_mhp_all,11,520,0,2048,,1342,0,75.0656
+BLB block4 Wo direct,11,,,,9169,9133,0,158.928
+BLB MHP-ALL matmulcc,0,759,0,1024,,1006,1,24.848
+BLB block4 softmax_v_mhp_all,0,520,0,2048,,1342,1,75.3606
+BLB block4 Wo direct,0,,,,9159,9123,1,159.754
+BLB MHP-ALL matmulcc,1,759,0,1024,,1006,1,24.7672
+BLB block4 softmax_v_mhp_all,1,520,0,2048,,1342,1,75.4835
+BLB block4 Wo direct,1,,,,9156,9120,1,159.121
+BLB MHP-ALL matmulcc,2,759,0,1024,,1006,1,24.7626
+BLB block4 softmax_v_mhp_all,2,520,0,2048,,1342,1,75.2169
+BLB block4 Wo direct,2,,,,9162,9126,1,159.219
+BLB MHP-ALL matmulcc,3,759,0,1024,,1006,1,24.77
+BLB block4 softmax_v_mhp_all,3,520,0,2048,,1342,1,75.1514
+BLB block4 Wo direct,3,,,,9161,9125,1,159.163
+BLB MHP-ALL matmulcc,4,759,0,1024,,1006,1,24.7826
+BLB block4 softmax_v_mhp_all,4,520,0,2048,,1342,1,75.3295
+BLB block4 Wo direct,4,,,,9172,9136,1,159.338
+BLB MHP-ALL matmulcc,5,759,0,1024,,1006,1,24.7724
+BLB block4 softmax_v_mhp_all,5,520,0,2048,,1342,1,75.7228
+BLB block4 Wo direct,5,,,,9170,9134,1,159.382
+BLB MHP-ALL matmulcc,6,759,0,1024,,1006,1,24.764
+BLB block4 softmax_v_mhp_all,6,520,0,2048,,1342,1,75.4477
+BLB block4 Wo direct,6,,,,9165,9129,1,159.535
+BLB MHP-ALL matmulcc,7,759,0,1024,,1006,1,24.7537
+BLB block4 softmax_v_mhp_all,7,520,0,2048,,1342,1,74.8265
+BLB block4 Wo direct,7,,,,9161,9125,1,158.725
+BLB MHP-ALL matmulcc,8,759,0,1024,,1006,1,25.2298
+BLB block4 softmax_v_mhp_all,8,520,0,2048,,1342,1,76.5195
+BLB block4 Wo direct,8,,,,9163,9127,1,161.744
+BLB MHP-ALL matmulcc,9,759,0,1024,,1006,1,24.779
+BLB block4 softmax_v_mhp_all,9,520,0,2048,,1342,1,75.1381
+BLB block4 Wo direct,9,,,,9165,9129,1,159.519
+BLB MHP-ALL matmulcc,10,759,0,1024,,1006,1,24.7688
+BLB block4 softmax_v_mhp_all,10,520,0,2048,,1342,1,75.1867
+BLB block4 Wo direct,10,,,,9163,9127,1,159.0
+BLB MHP-ALL matmulcc,11,759,0,1024,,1006,1,24.7831
+BLB block4 softmax_v_mhp_all,11,520,0,2048,,1342,1,75.2855
+BLB block4 Wo direct,11,,,,9169,9133,1,159.258
+BLB MHP-ALL matmulcc,0,759,0,1024,,1006,2,24.85
+BLB block4 softmax_v_mhp_all,0,520,0,2048,,1342,2,75.3072
+BLB block4 Wo direct,0,,,,9159,9123,2,159.538
+BLB MHP-ALL matmulcc,1,759,0,1024,,1006,2,24.7137
+BLB block4 softmax_v_mhp_all,1,520,0,2048,,1342,2,75.1258
+BLB block4 Wo direct,1,,,,9156,9120,2,158.843
+BLB MHP-ALL matmulcc,2,759,0,1024,,1006,2,24.7574
+BLB block4 softmax_v_mhp_all,2,520,0,2048,,1342,2,75.2399
+BLB block4 Wo direct,2,,,,9162,9126,2,159.107
+BLB MHP-ALL matmulcc,3,759,0,1024,,1006,2,24.743
+BLB block4 softmax_v_mhp_all,3,520,0,2048,,1342,2,74.8304
+BLB block4 Wo direct,3,,,,9161,9125,2,159.615
+BLB MHP-ALL matmulcc,4,759,0,1024,,1006,2,24.8777
+BLB block4 softmax_v_mhp_all,4,520,0,2048,,1342,2,75.1855
+BLB block4 Wo direct,4,,,,9172,9136,2,159.961
+BLB MHP-ALL matmulcc,5,759,0,1024,,1006,2,24.7069
+BLB block4 softmax_v_mhp_all,5,520,0,2048,,1342,2,75.1387
+BLB block4 Wo direct,5,,,,9170,9134,2,158.865
+BLB MHP-ALL matmulcc,6,759,0,1024,,1006,2,24.7727
+BLB block4 softmax_v_mhp_all,6,520,0,2048,,1342,2,75.0662
+BLB block4 Wo direct,6,,,,9165,9129,2,158.594
+BLB MHP-ALL matmulcc,7,759,0,1024,,1006,2,24.8639
+BLB block4 softmax_v_mhp_all,7,520,0,2048,,1342,2,75.0272
+BLB block4 Wo direct,7,,,,9161,9125,2,158.786
+BLB MHP-ALL matmulcc,8,759,0,1024,,1006,2,24.8025
+BLB block4 softmax_v_mhp_all,8,520,0,2048,,1342,2,75.0599
+BLB block4 Wo direct,8,,,,9163,9127,2,159.832
+BLB MHP-ALL matmulcc,9,759,0,1024,,1006,2,24.6937
+BLB block4 softmax_v_mhp_all,9,520,0,2048,,1342,2,75.0933
+BLB block4 Wo direct,9,,,,9165,9129,2,159.355
+BLB MHP-ALL matmulcc,10,759,0,1024,,1006,2,24.6739
+BLB block4 softmax_v_mhp_all,10,520,0,2048,,1342,2,74.9092
+BLB block4 Wo direct,10,,,,9163,9127,2,158.668
+BLB MHP-ALL matmulcc,11,759,0,1024,,1006,2,24.6923
+BLB block4 softmax_v_mhp_all,11,520,0,2048,,1342,2,75.4311
+BLB block4 Wo direct,11,,,,9169,9133,2,159.656
+BLB MHP-ALL matmulcc,0,759,0,1024,,1006,3,24.7655
+BLB block4 softmax_v_mhp_all,0,520,0,2048,,1342,3,75.2536
+BLB block4 Wo direct,0,,,,9159,9123,3,159.323
+BLB MHP-ALL matmulcc,1,759,0,1024,,1006,3,24.6846
+BLB block4 softmax_v_mhp_all,1,520,0,2048,,1342,3,74.96
+BLB block4 Wo direct,1,,,,9156,9120,3,159.036
+BLB MHP-ALL matmulcc,2,759,0,1024,,1006,3,24.6827
+BLB block4 softmax_v_mhp_all,2,520,0,2048,,1342,3,75.0949
+BLB block4 Wo direct,2,,,,9162,9126,3,158.81
+BLB MHP-ALL matmulcc,3,759,0,1024,,1006,3,24.7245
+BLB block4 softmax_v_mhp_all,3,520,0,2048,,1342,3,75.0335
+BLB block4 Wo direct,3,,,,9161,9125,3,158.776
+BLB MHP-ALL matmulcc,4,759,0,1024,,1006,3,24.7243
+BLB block4 softmax_v_mhp_all,4,520,0,2048,,1342,3,74.9738
+BLB block4 Wo direct,4,,,,9172,9136,3,159.566
+BLB MHP-ALL matmulcc,5,759,0,1024,,1006,3,24.7229
+BLB block4 softmax_v_mhp_all,5,520,0,2048,,1342,3,75.0067
+BLB block4 Wo direct,5,,,,9170,9134,3,159.233
+BLB MHP-ALL matmulcc,6,759,0,1024,,1006,3,24.6746
+BLB block4 softmax_v_mhp_all,6,520,0,2048,,1342,3,75.3457
+BLB block4 Wo direct,6,,,,9165,9129,3,159.294
+BLB MHP-ALL matmulcc,7,759,0,1024,,1006,3,24.6702
+BLB block4 softmax_v_mhp_all,7,520,0,2048,,1342,3,74.6556
+BLB block4 Wo direct,7,,,,9161,9125,3,158.191
+BLB MHP-ALL matmulcc,8,759,0,1024,,1006,3,24.8244
+BLB block4 softmax_v_mhp_all,8,520,0,2048,,1342,3,74.9944
+BLB block4 Wo direct,8,,,,9163,9127,3,159.041
+BLB MHP-ALL matmulcc,9,759,0,1024,,1006,3,24.6545
+BLB block4 softmax_v_mhp_all,9,520,0,2048,,1342,3,74.8669
+BLB block4 Wo direct,9,,,,9165,9129,3,158.767
+BLB MHP-ALL matmulcc,10,759,0,1024,,1006,3,24.6974
+BLB block4 softmax_v_mhp_all,10,520,0,2048,,1342,3,74.9681
+BLB block4 Wo direct,10,,,,9163,9127,3,158.663
+BLB MHP-ALL matmulcc,11,759,0,1024,,1006,3,24.6989
+BLB block4 softmax_v_mhp_all,11,520,0,2048,,1342,3,74.8325
+BLB block4 Wo direct,11,,,,9169,9133,3,158.961
+BLB MHP-ALL matmulcc,0,759,0,1024,,1006,4,24.8212
+BLB block4 softmax_v_mhp_all,0,520,0,2048,,1342,4,75.2696
+BLB block4 Wo direct,0,,,,9159,9123,4,159.133
+BLB MHP-ALL matmulcc,1,759,0,1024,,1006,4,24.7718
+BLB block4 softmax_v_mhp_all,1,520,0,2048,,1342,4,75.0695
+BLB block4 Wo direct,1,,,,9156,9120,4,159.145
+BLB MHP-ALL matmulcc,2,759,0,1024,,1006,4,24.7183
+BLB block4 softmax_v_mhp_all,2,520,0,2048,,1342,4,74.9433
+BLB block4 Wo direct,2,,,,9162,9126,4,158.954
+BLB MHP-ALL matmulcc,3,759,0,1024,,1006,4,24.7381
+BLB block4 softmax_v_mhp_all,3,520,0,2048,,1342,4,75.0751
+BLB block4 Wo direct,3,,,,9161,9125,4,158.868
+BLB MHP-ALL matmulcc,4,759,0,1024,,1006,4,24.738
+BLB block4 softmax_v_mhp_all,4,520,0,2048,,1342,4,75.1505
+BLB block4 Wo direct,4,,,,9172,9136,4,159.273
+BLB MHP-ALL matmulcc,5,759,0,1024,,1006,4,24.7321
+BLB block4 softmax_v_mhp_all,5,520,0,2048,,1342,4,75.1051
+BLB block4 Wo direct,5,,,,9170,9134,4,158.891
+BLB MHP-ALL matmulcc,6,759,0,1024,,1006,4,24.7811
+BLB block4 softmax_v_mhp_all,6,520,0,2048,,1342,4,74.9299
+BLB block4 Wo direct,6,,,,9165,9129,4,159.116
+BLB MHP-ALL matmulcc,7,759,0,1024,,1006,4,24.7553
+BLB block4 softmax_v_mhp_all,7,520,0,2048,,1342,4,75.0441
+BLB block4 Wo direct,7,,,,9161,9125,4,159.051
+BLB MHP-ALL matmulcc,8,759,0,1024,,1006,4,24.707
+BLB block4 softmax_v_mhp_all,8,520,0,2048,,1342,4,75.1006
+BLB block4 Wo direct,8,,,,9163,9127,4,158.986
+BLB MHP-ALL matmulcc,9,759,0,1024,,1006,4,24.7407
+BLB block4 softmax_v_mhp_all,9,520,0,2048,,1342,4,74.9034
+BLB block4 Wo direct,9,,,,9165,9129,4,159.17
+BLB MHP-ALL matmulcc,10,759,0,1024,,1006,4,24.7946
+BLB block4 softmax_v_mhp_all,10,520,0,2048,,1342,4,75.0788
+BLB block4 Wo direct,10,,,,9163,9127,4,158.608
+BLB MHP-ALL matmulcc,11,759,0,1024,,1006,4,24.816
+BLB block4 softmax_v_mhp_all,11,520,0,2048,,1342,4,75.0906
+BLB block4 Wo direct,11,,,,9169,9133,4,159.182
+BLB MHP-ALL matmulcc,0,759,0,1024,,1006,5,24.8255
+BLB block4 softmax_v_mhp_all,0,520,0,2048,,1342,5,74.9084
+BLB block4 Wo direct,0,,,,9159,9123,5,159.257
+BLB MHP-ALL matmulcc,1,759,0,1024,,1006,5,24.8421
+BLB block4 softmax_v_mhp_all,1,520,0,2048,,1342,5,75.1893
+BLB block4 Wo direct,1,,,,9156,9120,5,159.439
+BLB MHP-ALL matmulcc,2,759,0,1024,,1006,5,24.8422
+BLB block4 softmax_v_mhp_all,2,520,0,2048,,1342,5,74.8219
+BLB block4 Wo direct,2,,,,9162,9126,5,159.378
+BLB MHP-ALL matmulcc,3,759,0,1024,,1006,5,24.7435
+BLB block4 softmax_v_mhp_all,3,520,0,2048,,1342,5,74.7707
+BLB block4 Wo direct,3,,,,9161,9125,5,158.945
+BLB MHP-ALL matmulcc,4,759,0,1024,,1006,5,24.7481
+BLB block4 softmax_v_mhp_all,4,520,0,2048,,1342,5,74.8568
+BLB block4 Wo direct,4,,,,9172,9136,5,158.836
+BLB MHP-ALL matmulcc,5,759,0,1024,,1006,5,24.8492
+BLB block4 softmax_v_mhp_all,5,520,0,2048,,1342,5,74.9291
+BLB block4 Wo direct,5,,,,9170,9134,5,159.008
+BLB MHP-ALL matmulcc,6,759,0,1024,,1006,5,24.7648
+BLB block4 softmax_v_mhp_all,6,520,0,2048,,1342,5,75.0295
+BLB block4 Wo direct,6,,,,9165,9129,5,159.466
+BLB MHP-ALL matmulcc,7,759,0,1024,,1006,5,24.7709
+BLB block4 softmax_v_mhp_all,7,520,0,2048,,1342,5,75.0803
+BLB block4 Wo direct,7,,,,9161,9125,5,159.154
+BLB MHP-ALL matmulcc,8,759,0,1024,,1006,5,24.7557
+BLB block4 softmax_v_mhp_all,8,520,0,2048,,1342,5,74.9506
+BLB block4 Wo direct,8,,,,9163,9127,5,159.636
+BLB MHP-ALL matmulcc,9,759,0,1024,,1006,5,24.7739
+BLB block4 softmax_v_mhp_all,9,520,0,2048,,1342,5,75.2979
+BLB block4 Wo direct,9,,,,9165,9129,5,158.922
+BLB MHP-ALL matmulcc,10,759,0,1024,,1006,5,24.8209
+BLB block4 softmax_v_mhp_all,10,520,0,2048,,1342,5,74.9819
+BLB block4 Wo direct,10,,,,9163,9127,5,159.209
+BLB MHP-ALL matmulcc,11,759,0,1024,,1006,5,24.7409
+BLB block4 softmax_v_mhp_all,11,520,0,2048,,1342,5,74.845
+BLB block4 Wo direct,11,,,,9169,9133,5,158.818
+BLB MHP-ALL matmulcc,0,759,0,1024,,1006,6,24.8631
+BLB block4 softmax_v_mhp_all,0,520,0,2048,,1342,6,75.0327
+BLB block4 Wo direct,0,,,,9159,9123,6,162.353
+BLB MHP-ALL matmulcc,1,759,0,1024,,1006,6,24.7482
+BLB block4 softmax_v_mhp_all,1,520,0,2048,,1342,6,75.1585
+BLB block4 Wo direct,1,,,,9156,9120,6,159.277
+BLB MHP-ALL matmulcc,2,759,0,1024,,1006,6,24.8603
+BLB block4 softmax_v_mhp_all,2,520,0,2048,,1342,6,75.3335
+BLB block4 Wo direct,2,,,,9162,9126,6,161.563
+BLB MHP-ALL matmulcc,3,759,0,1024,,1006,6,24.8141
+BLB block4 softmax_v_mhp_all,3,520,0,2048,,1342,6,75.0212
+BLB block4 Wo direct,3,,,,9161,9125,6,158.757
+BLB MHP-ALL matmulcc,4,759,0,1024,,1006,6,24.7641
+BLB block4 softmax_v_mhp_all,4,520,0,2048,,1342,6,75.4444
+BLB block4 Wo direct,4,,,,9172,9136,6,159.675
+BLB MHP-ALL matmulcc,5,759,0,1024,,1006,6,24.7299
+BLB block4 softmax_v_mhp_all,5,520,0,2048,,1342,6,75.1972
+BLB block4 Wo direct,5,,,,9170,9134,6,159.002
+BLB MHP-ALL matmulcc,6,759,0,1024,,1006,6,25.0089
+BLB block4 softmax_v_mhp_all,6,520,0,2048,,1342,6,75.549
+BLB block4 Wo direct,6,,,,9165,9129,6,159.862
+BLB MHP-ALL matmulcc,7,759,0,1024,,1006,6,24.8366
+BLB block4 softmax_v_mhp_all,7,520,0,2048,,1342,6,75.0631
+BLB block4 Wo direct,7,,,,9161,9125,6,159.032
+BLB MHP-ALL matmulcc,8,759,0,1024,,1006,6,24.85
+BLB block4 softmax_v_mhp_all,8,520,0,2048,,1342,6,75.1068
+BLB block4 Wo direct,8,,,,9163,9127,6,159.54
+BLB MHP-ALL matmulcc,9,759,0,1024,,1006,6,24.732
+BLB block4 softmax_v_mhp_all,9,520,0,2048,,1342,6,75.5174
+BLB block4 Wo direct,9,,,,9165,9129,6,160.311
+BLB MHP-ALL matmulcc,10,759,0,1024,,1006,6,24.8253
+BLB block4 softmax_v_mhp_all,10,520,0,2048,,1342,6,75.1504
+BLB block4 Wo direct,10,,,,9163,9127,6,159.153
+BLB MHP-ALL matmulcc,11,759,0,1024,,1006,6,24.737
+BLB block4 softmax_v_mhp_all,11,520,0,2048,,1342,6,75.577
+BLB block4 Wo direct,11,,,,9169,9133,6,158.813
+BLB MHP-ALL matmulcc,0,759,0,1024,,1006,7,25.3334
+BLB block4 softmax_v_mhp_all,0,520,0,2048,,1342,7,76.8092
+BLB block4 Wo direct,0,,,,9159,9123,7,162.569
+BLB MHP-ALL matmulcc,1,759,0,1024,,1006,7,24.7838
+BLB block4 softmax_v_mhp_all,1,520,0,2048,,1342,7,75.0263
+BLB block4 Wo direct,1,,,,9156,9120,7,159.012
+BLB MHP-ALL matmulcc,2,759,0,1024,,1006,7,24.8458
+BLB block4 softmax_v_mhp_all,2,520,0,2048,,1342,7,75.4729
+BLB block4 Wo direct,2,,,,9162,9126,7,159.53
+BLB MHP-ALL matmulcc,3,759,0,1024,,1006,7,24.8146
+BLB block4 softmax_v_mhp_all,3,520,0,2048,,1342,7,74.8477
+BLB block4 Wo direct,3,,,,9161,9125,7,158.954
+BLB MHP-ALL matmulcc,4,759,0,1024,,1006,7,24.743
+BLB block4 softmax_v_mhp_all,4,520,0,2048,,1342,7,75.0576
+BLB block4 Wo direct,4,,,,9172,9136,7,159.277
+BLB MHP-ALL matmulcc,5,759,0,1024,,1006,7,24.861
+BLB block4 softmax_v_mhp_all,5,520,0,2048,,1342,7,75.2353
+BLB block4 Wo direct,5,,,,9170,9134,7,158.881
+BLB MHP-ALL matmulcc,6,759,0,1024,,1006,7,24.7797
+BLB block4 softmax_v_mhp_all,6,520,0,2048,,1342,7,75.1628
+BLB block4 Wo direct,6,,,,9165,9129,7,159.058
+BLB MHP-ALL matmulcc,7,759,0,1024,,1006,7,24.7385
+BLB block4 softmax_v_mhp_all,7,520,0,2048,,1342,7,75.1233
+BLB block4 Wo direct,7,,,,9161,9125,7,159.139
+BLB MHP-ALL matmulcc,8,759,0,1024,,1006,7,24.8095
+BLB block4 softmax_v_mhp_all,8,520,0,2048,,1342,7,75.2147
+BLB block4 Wo direct,8,,,,9163,9127,7,159.237
+BLB MHP-ALL matmulcc,9,759,0,1024,,1006,7,24.7879
+BLB block4 softmax_v_mhp_all,9,520,0,2048,,1342,7,75.0994
+BLB block4 Wo direct,9,,,,9165,9129,7,158.853
+BLB MHP-ALL matmulcc,10,759,0,1024,,1006,7,24.8928
+BLB block4 softmax_v_mhp_all,10,520,0,2048,,1342,7,74.9831
+BLB block4 Wo direct,10,,,,9163,9127,7,158.905
+BLB MHP-ALL matmulcc,11,759,0,1024,,1006,7,24.8691
+BLB block4 softmax_v_mhp_all,11,520,0,2048,,1342,7,75.0481
+BLB block4 Wo direct,11,,,,9169,9133,7,159.12

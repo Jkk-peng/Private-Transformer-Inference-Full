@@ -1,0 +1,26 @@
+{
+    "scales":{
+        "block1/2": 10,
+        "block2/3": 11,
+        "block3/4": 13,
+        "block4/5": 10,
+        "block5/1": 13
+    },
+    "ell":{
+        "block1/2": 26,
+        "block2/3": 20,
+        "block3/4": 30,
+        "block4/5": 18,
+        "block5/1": 128,
+        "comment": "block3/4need tobe checked, different iteration may have different mag bound" 
+    },
+    "ell_extend":{
+        "block1/2": 56,
+        "block2/3": 56,
+        "block3/4": 64,
+        "block4/5": 64,
+        "block5/1": 64,
+        "comment": "extended ell for locally truncation and reconstruction correctness" 
+    }
+
+}

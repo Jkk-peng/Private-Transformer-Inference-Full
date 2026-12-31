@@ -1,0 +1,68 @@
+{
+  "_comment": [
+    "Layer-wise approximation config for secure CKKS/MPC BERT runs.",
+    "gelu arrays are per-transformer-layer polynomial degrees.",
+    "gelu_coefficients are raw piecewise coefficients in ascending powers of x:",
+    "  positive: c0 + c1*x + ... for x in [0, 2.7]",
+    "  negative: c0 + c1*x + ... for x in [-2.7, 0]",
+    "The HE implementation emits positive and negative candidates directly,",
+    "then MPC muxes them by the sign bit before the outer |x| < 2.7 mux."
+  ],
+  "mrpc": {
+    "stage1": {
+      "gelu": [1, 1, 1, 1, 1, 4, 1, 1, 1, 1, 1, 1],
+      "softmax": [2, 2, 5, 5, 5, 2, 5, 2, 5, 5, 6, 2]
+    }
+  },
+  "gelu_coefficients": {
+    "0": {
+      "positive": [-0.20266642, 1.07484643],
+      "negative": [-0.20266642, -0.07484643]
+    },
+    "1": {
+      "positive": [-0.20266642, 1.07484643],
+      "negative": [-0.20266642, -0.07484643]
+    },
+    "2": {
+      "positive": [-0.12136484, 0.94386247, 0.04261206],
+      "negative": [-0.12136484, 0.05613753, 0.04261206]
+    },
+    "3": {
+      "positive": [-0.01524885, 0.57426473, 0.35500657, -0.07415983],
+      "negative": [-0.01524885, 0.42573527, 0.35500657, 0.07415983]
+    },
+    "4": {
+      "positive": [0.00746413, 0.42912546, 0.58960402, -0.20949432, 0.02540485],
+      "negative": [0.00746413, 0.57087454, 0.58960402, 0.20949432, 0.02540485]
+    }
+  },
+  "gelu_scale_plans": {
+    "1": {
+      "exact_graph": true,
+      "mpc_to_ckks_scale": 30,
+      "ln_product_scale": 60,
+      "gamma_scale": 20,
+      "gamma_out_scale": 30,
+      "ffn1_weight_scale": 22,
+      "ffn1_out_scale": 52,
+      "gelu_input_scale": 52,
+      "gelu_coeff_scale": 20,
+      "gelu_out_scale": 30
+    },
+    "4": {
+      "exact_graph": false,
+      "mpc_to_ckks_scale": 31,
+      "ln_square_out_scale": 31,
+      "gamma_scale": 20,
+      "gamma_out_scale": 51,
+      "ffn1_weight_scale": 22,
+      "ffn1_out_scale": 31,
+      "gelu_input_scale": 31,
+      "gelu_power_scale": 31,
+      "gelu_lift_scale": 31,
+      "gelu_coeff_scale": 20,
+      "gelu_term_scale": 82,
+      "gelu_out_scale": 31
+    }
+  }
+}

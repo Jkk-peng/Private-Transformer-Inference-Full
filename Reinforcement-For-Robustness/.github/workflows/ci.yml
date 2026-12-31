@@ -1,0 +1,47 @@
+name: ci
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+    branches: ["**"]
+
+# Cancel duplicate runs when a branch is pushed quickly.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  # ----------------------------------------------------------------------
+  # Lint: ruff covers ~700 rules including most flake8 / pyflakes / isort.
+  # Style is enforced via ruff format (a stricter superset of black).
+  # ----------------------------------------------------------------------
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11", cache: "pip" }
+      - name: Install ruff
+        run: pip install "ruff>=0.4,<1.0"
+      - name: Ruff check
+        # `--no-cache` so a flaky cache never masks new errors.
+        run: ruff check --no-cache .
+      - name: Ruff format check
+        run: ruff format --no-cache --check .
+
+  # ----------------------------------------------------------------------
+  # Security: scan requirements.txt for known CVEs. Non-blocking for now
+  # (continue-on-error) — once the team triages, flip to required.
+  # ----------------------------------------------------------------------
+  audit:
+    runs-on: ubuntu-latest
+    continue-on-error: true   # advisory; tighten once triaged
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11", cache: "pip" }
+      - name: Install pip-audit
+        run: pip install pip-audit
+      - name: Audit requirements.txt
+        run: pip-audit --requirement requirements.txt --strict

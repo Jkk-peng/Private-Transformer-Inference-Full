@@ -1,0 +1,4 @@
+variant,block,one_shot_total_s,observed_total_s,offline_reusable_s,online_est_s,mpc_to_he_s,he_to_mpc_s,conversion_io_s,conversion_total_s,conversion_active_minparty_s,conversion_sync_wait_proxy_s,he_core_online_s,mpc_online_s,online_phase_sum_check_s,online_phase_residual_s,mutual_raw_timer_sum_s,mutual_scaled_out_s,mutual_untracked_to_mpc_s,other_online_or_unattributed_s
+legacy_deg4,Head(MPC),nan,nan,0.0,nan,0.0,0.0,0.0,0.0,0.0,0.0,0.0,nan,nan,0.0,0.0,0.0,0.0,0.0
+heopt_deg4,Head(MPC),nan,nan,0.0,nan,0.0,0.0,0.0,0.0,0.0,0.0,0.0,nan,nan,0.0,0.0,0.0,0.0,0.0
+heopt_layerwise,Head(MPC),nan,nan,0.0,nan,0.0,0.0,0.0,0.0,0.0,0.0,0.0,nan,nan,0.0,0.0,0.0,0.0,0.0

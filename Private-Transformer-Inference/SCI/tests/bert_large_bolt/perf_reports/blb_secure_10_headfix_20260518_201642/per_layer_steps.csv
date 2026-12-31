@@ -1,0 +1,769 @@
+sample_id,layer,step,step_label,seconds
+0,0,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.000741776
+0,0,2,Block2 LN part2 + QKV + QK^T,81.9448
+0,0,3,Block3 softmax,23.8718
+0,0,4,Block4 softmax*V + Wo + LN1 part1,307.588
+0,0,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0588666
+0,0,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.175
+0,0,7,Block5 GeLU nonlinear (MPC cmp/mux),3.39455
+0,0,8,FFN2 bridge + residual + next LN part1,112.703
+0,1,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0761551
+0,1,2,Block2 LN part2 + QKV + QK^T,84.2112
+0,1,3,Block3 softmax,23.7467
+0,1,4,Block4 softmax*V + Wo + LN1 part1,306.742
+0,1,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0632164
+0,1,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.489
+0,1,7,Block5 GeLU nonlinear (MPC cmp/mux),3.37086
+0,1,8,FFN2 bridge + residual + next LN part1,112.388
+0,2,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.057778
+0,2,2,Block2 LN part2 + QKV + QK^T,79.2083
+0,2,3,Block3 softmax,23.8072
+0,2,4,Block4 softmax*V + Wo + LN1 part1,305.74
+0,2,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0659789
+0,2,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.498
+0,2,7,Block5 GeLU nonlinear (MPC cmp/mux),3.36282
+0,2,8,FFN2 bridge + residual + next LN part1,112.303
+0,3,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0609136
+0,3,2,Block2 LN part2 + QKV + QK^T,84.0831
+0,3,3,Block3 softmax,23.8729
+0,3,4,Block4 softmax*V + Wo + LN1 part1,306.582
+0,3,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.064579
+0,3,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.399
+0,3,7,Block5 GeLU nonlinear (MPC cmp/mux),3.3742
+0,3,8,FFN2 bridge + residual + next LN part1,112.402
+0,4,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0677917
+0,4,2,Block2 LN part2 + QKV + QK^T,84.2187
+0,4,3,Block3 softmax,24.0384
+0,4,4,Block4 softmax*V + Wo + LN1 part1,306.143
+0,4,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.066019
+0,4,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.238
+0,4,7,Block5 GeLU nonlinear (MPC cmp/mux),3.33016
+0,4,8,FFN2 bridge + residual + next LN part1,112.227
+0,5,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.056811
+0,5,2,Block2 LN part2 + QKV + QK^T,83.5793
+0,5,3,Block3 softmax,23.7857
+0,5,4,Block4 softmax*V + Wo + LN1 part1,306.048
+0,5,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0563511
+0,5,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.875
+0,5,7,Block5 GeLU nonlinear (MPC cmp/mux),3.3267
+0,5,8,FFN2 bridge + residual + next LN part1,112.266
+0,6,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0581626
+0,6,2,Block2 LN part2 + QKV + QK^T,83.5592
+0,6,3,Block3 softmax,23.8587
+0,6,4,Block4 softmax*V + Wo + LN1 part1,307.003
+0,6,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.05794
+0,6,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.512
+0,6,7,Block5 GeLU nonlinear (MPC cmp/mux),3.37989
+0,6,8,FFN2 bridge + residual + next LN part1,112.858
+0,7,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0623336
+0,7,2,Block2 LN part2 + QKV + QK^T,83.6875
+0,7,3,Block3 softmax,23.7638
+0,7,4,Block4 softmax*V + Wo + LN1 part1,306.231
+0,7,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.057651
+0,7,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.12
+0,7,7,Block5 GeLU nonlinear (MPC cmp/mux),3.35446
+0,7,8,FFN2 bridge + residual + next LN part1,112.426
+0,8,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0597209
+0,8,2,Block2 LN part2 + QKV + QK^T,84.3721
+0,8,3,Block3 softmax,23.8973
+0,8,4,Block4 softmax*V + Wo + LN1 part1,306.432
+0,8,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0627295
+0,8,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.06
+0,8,7,Block5 GeLU nonlinear (MPC cmp/mux),3.37306
+0,8,8,FFN2 bridge + residual + next LN part1,112.442
+0,9,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0583625
+0,9,2,Block2 LN part2 + QKV + QK^T,84.0201
+0,9,3,Block3 softmax,23.7699
+0,9,4,Block4 softmax*V + Wo + LN1 part1,307.076
+0,9,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0578649
+0,9,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.486
+0,9,7,Block5 GeLU nonlinear (MPC cmp/mux),3.36263
+0,9,8,FFN2 bridge + residual + next LN part1,112.338
+0,10,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0679098
+0,10,2,Block2 LN part2 + QKV + QK^T,84.2912
+0,10,3,Block3 softmax,23.878
+0,10,4,Block4 softmax*V + Wo + LN1 part1,306.818
+0,10,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0605135
+0,10,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.055
+0,10,7,Block5 GeLU nonlinear (MPC cmp/mux),3.34349
+0,10,8,FFN2 bridge + residual + next LN part1,113.031
+0,11,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0603469
+0,11,2,Block2 LN part2 + QKV + QK^T,83.6189
+0,11,3,Block3 softmax,23.8291
+0,11,4,Block4 softmax*V + Wo + LN1 part1,305.926
+0,11,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0577077
+0,11,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.735
+0,11,7,Block5 GeLU nonlinear (MPC cmp/mux),3.37352
+0,11,8,FFN2 bridge + residual + next LN part1,112.342
+1,0,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.000730384
+1,0,2,Block2 LN part2 + QKV + QK^T,81.5007
+1,0,3,Block3 softmax,23.8203
+1,0,4,Block4 softmax*V + Wo + LN1 part1,307.495
+1,0,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0589943
+1,0,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.778
+1,0,7,Block5 GeLU nonlinear (MPC cmp/mux),3.37118
+1,0,8,FFN2 bridge + residual + next LN part1,112.71
+1,1,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0566243
+1,1,2,Block2 LN part2 + QKV + QK^T,84.2717
+1,1,3,Block3 softmax,23.9082
+1,1,4,Block4 softmax*V + Wo + LN1 part1,306.689
+1,1,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0572346
+1,1,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.433
+1,1,7,Block5 GeLU nonlinear (MPC cmp/mux),3.37366
+1,1,8,FFN2 bridge + residual + next LN part1,112.636
+1,2,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0606462
+1,2,2,Block2 LN part2 + QKV + QK^T,84.3194
+1,2,3,Block3 softmax,23.803
+1,2,4,Block4 softmax*V + Wo + LN1 part1,306.46
+1,2,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0588963
+1,2,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.327
+1,2,7,Block5 GeLU nonlinear (MPC cmp/mux),3.38897
+1,2,8,FFN2 bridge + residual + next LN part1,112.793
+1,3,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.060046
+1,3,2,Block2 LN part2 + QKV + QK^T,84.0042
+1,3,3,Block3 softmax,23.9424
+1,3,4,Block4 softmax*V + Wo + LN1 part1,306.188
+1,3,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0588127
+1,3,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.811
+1,3,7,Block5 GeLU nonlinear (MPC cmp/mux),3.34727
+1,3,8,FFN2 bridge + residual + next LN part1,112.486
+1,4,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0573064
+1,4,2,Block2 LN part2 + QKV + QK^T,84.1305
+1,4,3,Block3 softmax,23.8923
+1,4,4,Block4 softmax*V + Wo + LN1 part1,306.663
+1,4,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0564846
+1,4,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.892
+1,4,7,Block5 GeLU nonlinear (MPC cmp/mux),3.39254
+1,4,8,FFN2 bridge + residual + next LN part1,112.481
+1,5,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0593006
+1,5,2,Block2 LN part2 + QKV + QK^T,83.9168
+1,5,3,Block3 softmax,23.974
+1,5,4,Block4 softmax*V + Wo + LN1 part1,307.106
+1,5,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0655914
+1,5,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.694
+1,5,7,Block5 GeLU nonlinear (MPC cmp/mux),3.36949
+1,5,8,FFN2 bridge + residual + next LN part1,112.389
+1,6,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0621523
+1,6,2,Block2 LN part2 + QKV + QK^T,79.3643
+1,6,3,Block3 softmax,23.7237
+1,6,4,Block4 softmax*V + Wo + LN1 part1,307.003
+1,6,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0575099
+1,6,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.512
+1,6,7,Block5 GeLU nonlinear (MPC cmp/mux),3.38228
+1,6,8,FFN2 bridge + residual + next LN part1,112.757
+1,7,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0575819
+1,7,2,Block2 LN part2 + QKV + QK^T,84.1945
+1,7,3,Block3 softmax,23.919
+1,7,4,Block4 softmax*V + Wo + LN1 part1,305.634
+1,7,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0670986
+1,7,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.586
+1,7,7,Block5 GeLU nonlinear (MPC cmp/mux),3.37303
+1,7,8,FFN2 bridge + residual + next LN part1,112.589
+1,8,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0674131
+1,8,2,Block2 LN part2 + QKV + QK^T,85.1941
+1,8,3,Block3 softmax,24.0014
+1,8,4,Block4 softmax*V + Wo + LN1 part1,311.016
+1,8,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0653417
+1,8,6,Block5 LN1 part2 + FFN1 + GeLU poly,149.369
+1,8,7,Block5 GeLU nonlinear (MPC cmp/mux),3.41288
+1,8,8,FFN2 bridge + residual + next LN part1,113.547
+1,9,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0591166
+1,9,2,Block2 LN part2 + QKV + QK^T,83.9618
+1,9,3,Block3 softmax,23.8015
+1,9,4,Block4 softmax*V + Wo + LN1 part1,306.722
+1,9,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0584537
+1,9,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.465
+1,9,7,Block5 GeLU nonlinear (MPC cmp/mux),3.40323
+1,9,8,FFN2 bridge + residual + next LN part1,113.197
+1,10,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0618544
+1,10,2,Block2 LN part2 + QKV + QK^T,83.8421
+1,10,3,Block3 softmax,23.8619
+1,10,4,Block4 softmax*V + Wo + LN1 part1,306.224
+1,10,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0598871
+1,10,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.416
+1,10,7,Block5 GeLU nonlinear (MPC cmp/mux),3.36205
+1,10,8,FFN2 bridge + residual + next LN part1,112.526
+1,11,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0649041
+1,11,2,Block2 LN part2 + QKV + QK^T,83.8184
+1,11,3,Block3 softmax,23.8418
+1,11,4,Block4 softmax*V + Wo + LN1 part1,306.841
+1,11,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0630975
+1,11,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.81
+1,11,7,Block5 GeLU nonlinear (MPC cmp/mux),3.39732
+1,11,8,FFN2 bridge + residual + next LN part1,112.317
+2,0,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.00073172
+2,0,2,Block2 LN part2 + QKV + QK^T,81.5322
+2,0,3,Block3 softmax,24.01
+2,0,4,Block4 softmax*V + Wo + LN1 part1,306.968
+2,0,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0572759
+2,0,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.185
+2,0,7,Block5 GeLU nonlinear (MPC cmp/mux),3.35278
+2,0,8,FFN2 bridge + residual + next LN part1,112.43
+2,1,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0658138
+2,1,2,Block2 LN part2 + QKV + QK^T,79.338
+2,1,3,Block3 softmax,23.7271
+2,1,4,Block4 softmax*V + Wo + LN1 part1,305.955
+2,1,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0735572
+2,1,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.301
+2,1,7,Block5 GeLU nonlinear (MPC cmp/mux),3.36505
+2,1,8,FFN2 bridge + residual + next LN part1,112.181
+2,2,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0596793
+2,2,2,Block2 LN part2 + QKV + QK^T,79.4043
+2,2,3,Block3 softmax,23.7955
+2,2,4,Block4 softmax*V + Wo + LN1 part1,306.376
+2,2,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0694256
+2,2,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.412
+2,2,7,Block5 GeLU nonlinear (MPC cmp/mux),3.41192
+2,2,8,FFN2 bridge + residual + next LN part1,112.269
+2,3,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0595298
+2,3,2,Block2 LN part2 + QKV + QK^T,83.7167
+2,3,3,Block3 softmax,23.9323
+2,3,4,Block4 softmax*V + Wo + LN1 part1,306.575
+2,3,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.060156
+2,3,6,Block5 LN1 part2 + FFN1 + GeLU poly,148.529
+2,3,7,Block5 GeLU nonlinear (MPC cmp/mux),3.363
+2,3,8,FFN2 bridge + residual + next LN part1,112.735
+2,4,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0621246
+2,4,2,Block2 LN part2 + QKV + QK^T,84.3477
+2,4,3,Block3 softmax,23.914
+2,4,4,Block4 softmax*V + Wo + LN1 part1,307.049
+2,4,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.065125
+2,4,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.642
+2,4,7,Block5 GeLU nonlinear (MPC cmp/mux),3.38237
+2,4,8,FFN2 bridge + residual + next LN part1,113.065
+2,5,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0615631
+2,5,2,Block2 LN part2 + QKV + QK^T,84.2388
+2,5,3,Block3 softmax,23.8974
+2,5,4,Block4 softmax*V + Wo + LN1 part1,306.191
+2,5,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0588096
+2,5,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.162
+2,5,7,Block5 GeLU nonlinear (MPC cmp/mux),3.33863
+2,5,8,FFN2 bridge + residual + next LN part1,112.365
+2,6,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0577963
+2,6,2,Block2 LN part2 + QKV + QK^T,83.7473
+2,6,3,Block3 softmax,23.8354
+2,6,4,Block4 softmax*V + Wo + LN1 part1,305.836
+2,6,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0574701
+2,6,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.606
+2,6,7,Block5 GeLU nonlinear (MPC cmp/mux),3.3866
+2,6,8,FFN2 bridge + residual + next LN part1,112.157
+2,7,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0649128
+2,7,2,Block2 LN part2 + QKV + QK^T,84.3378
+2,7,3,Block3 softmax,23.8294
+2,7,4,Block4 softmax*V + Wo + LN1 part1,305.954
+2,7,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0590287
+2,7,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.804
+2,7,7,Block5 GeLU nonlinear (MPC cmp/mux),3.37168
+2,7,8,FFN2 bridge + residual + next LN part1,112.145
+2,8,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0581912
+2,8,2,Block2 LN part2 + QKV + QK^T,83.9969
+2,8,3,Block3 softmax,23.9019
+2,8,4,Block4 softmax*V + Wo + LN1 part1,306.739
+2,8,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0672386
+2,8,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.069
+2,8,7,Block5 GeLU nonlinear (MPC cmp/mux),3.38765
+2,8,8,FFN2 bridge + residual + next LN part1,112.228
+2,9,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0596499
+2,9,2,Block2 LN part2 + QKV + QK^T,83.766
+2,9,3,Block3 softmax,23.8414
+2,9,4,Block4 softmax*V + Wo + LN1 part1,306.452
+2,9,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0602414
+2,9,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.825
+2,9,7,Block5 GeLU nonlinear (MPC cmp/mux),3.38059
+2,9,8,FFN2 bridge + residual + next LN part1,112.171
+2,10,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0635908
+2,10,2,Block2 LN part2 + QKV + QK^T,83.4717
+2,10,3,Block3 softmax,23.9462
+2,10,4,Block4 softmax*V + Wo + LN1 part1,305.609
+2,10,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0632858
+2,10,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.957
+2,10,7,Block5 GeLU nonlinear (MPC cmp/mux),3.34767
+2,10,8,FFN2 bridge + residual + next LN part1,112.327
+2,11,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0676975
+2,11,2,Block2 LN part2 + QKV + QK^T,84.0435
+2,11,3,Block3 softmax,23.9301
+2,11,4,Block4 softmax*V + Wo + LN1 part1,307.046
+2,11,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0605713
+2,11,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.219
+2,11,7,Block5 GeLU nonlinear (MPC cmp/mux),3.4076
+2,11,8,FFN2 bridge + residual + next LN part1,112.677
+3,0,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.000724253
+3,0,2,Block2 LN part2 + QKV + QK^T,81.3974
+3,0,3,Block3 softmax,23.8288
+3,0,4,Block4 softmax*V + Wo + LN1 part1,305.61
+3,0,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.060627
+3,0,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.873
+3,0,7,Block5 GeLU nonlinear (MPC cmp/mux),3.35777
+3,0,8,FFN2 bridge + residual + next LN part1,112.413
+3,1,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0620062
+3,1,2,Block2 LN part2 + QKV + QK^T,84.1542
+3,1,3,Block3 softmax,23.8105
+3,1,4,Block4 softmax*V + Wo + LN1 part1,306.018
+3,1,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0567374
+3,1,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.295
+3,1,7,Block5 GeLU nonlinear (MPC cmp/mux),3.3551
+3,1,8,FFN2 bridge + residual + next LN part1,112.512
+3,2,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0659851
+3,2,2,Block2 LN part2 + QKV + QK^T,79.4852
+3,2,3,Block3 softmax,23.7179
+3,2,4,Block4 softmax*V + Wo + LN1 part1,306.014
+3,2,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0682915
+3,2,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.581
+3,2,7,Block5 GeLU nonlinear (MPC cmp/mux),3.33518
+3,2,8,FFN2 bridge + residual + next LN part1,112.327
+3,3,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0692795
+3,3,2,Block2 LN part2 + QKV + QK^T,84.4015
+3,3,3,Block3 softmax,23.788
+3,3,4,Block4 softmax*V + Wo + LN1 part1,305.848
+3,3,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0579668
+3,3,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.192
+3,3,7,Block5 GeLU nonlinear (MPC cmp/mux),3.33735
+3,3,8,FFN2 bridge + residual + next LN part1,112.8
+3,4,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0633667
+3,4,2,Block2 LN part2 + QKV + QK^T,84.2678
+3,4,3,Block3 softmax,23.8714
+3,4,4,Block4 softmax*V + Wo + LN1 part1,306.592
+3,4,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0624913
+3,4,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.544
+3,4,7,Block5 GeLU nonlinear (MPC cmp/mux),3.35701
+3,4,8,FFN2 bridge + residual + next LN part1,112.112
+3,5,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0608516
+3,5,2,Block2 LN part2 + QKV + QK^T,84.3282
+3,5,3,Block3 softmax,23.8806
+3,5,4,Block4 softmax*V + Wo + LN1 part1,306.088
+3,5,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0594189
+3,5,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.254
+3,5,7,Block5 GeLU nonlinear (MPC cmp/mux),3.34433
+3,5,8,FFN2 bridge + residual + next LN part1,112.906
+3,6,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0610876
+3,6,2,Block2 LN part2 + QKV + QK^T,84.151
+3,6,3,Block3 softmax,23.7897
+3,6,4,Block4 softmax*V + Wo + LN1 part1,306.564
+3,6,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0665703
+3,6,6,Block5 LN1 part2 + FFN1 + GeLU poly,148.086
+3,6,7,Block5 GeLU nonlinear (MPC cmp/mux),3.35369
+3,6,8,FFN2 bridge + residual + next LN part1,112.047
+3,7,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0571269
+3,7,2,Block2 LN part2 + QKV + QK^T,83.9265
+3,7,3,Block3 softmax,23.9384
+3,7,4,Block4 softmax*V + Wo + LN1 part1,304.407
+3,7,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0631754
+3,7,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.376
+3,7,7,Block5 GeLU nonlinear (MPC cmp/mux),3.389
+3,7,8,FFN2 bridge + residual + next LN part1,112.418
+3,8,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0657955
+3,8,2,Block2 LN part2 + QKV + QK^T,83.7678
+3,8,3,Block3 softmax,23.739
+3,8,4,Block4 softmax*V + Wo + LN1 part1,305.866
+3,8,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0598238
+3,8,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.593
+3,8,7,Block5 GeLU nonlinear (MPC cmp/mux),3.40057
+3,8,8,FFN2 bridge + residual + next LN part1,112.521
+3,9,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0583202
+3,9,2,Block2 LN part2 + QKV + QK^T,84.1684
+3,9,3,Block3 softmax,23.7534
+3,9,4,Block4 softmax*V + Wo + LN1 part1,305.687
+3,9,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0576042
+3,9,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.275
+3,9,7,Block5 GeLU nonlinear (MPC cmp/mux),3.32961
+3,9,8,FFN2 bridge + residual + next LN part1,112.235
+3,10,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0590316
+3,10,2,Block2 LN part2 + QKV + QK^T,83.991
+3,10,3,Block3 softmax,23.7944
+3,10,4,Block4 softmax*V + Wo + LN1 part1,305.622
+3,10,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0583418
+3,10,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.505
+3,10,7,Block5 GeLU nonlinear (MPC cmp/mux),3.3809
+3,10,8,FFN2 bridge + residual + next LN part1,112.459
+3,11,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0695174
+3,11,2,Block2 LN part2 + QKV + QK^T,79.1822
+3,11,3,Block3 softmax,23.9217
+3,11,4,Block4 softmax*V + Wo + LN1 part1,305.849
+3,11,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.062064
+3,11,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.153
+3,11,7,Block5 GeLU nonlinear (MPC cmp/mux),3.34541
+3,11,8,FFN2 bridge + residual + next LN part1,112.274
+4,0,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.000763027
+4,0,2,Block2 LN part2 + QKV + QK^T,81.4335
+4,0,3,Block3 softmax,23.8277
+4,0,4,Block4 softmax*V + Wo + LN1 part1,306.611
+4,0,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0594826
+4,0,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.159
+4,0,7,Block5 GeLU nonlinear (MPC cmp/mux),3.3934
+4,0,8,FFN2 bridge + residual + next LN part1,112.705
+4,1,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0589799
+4,1,2,Block2 LN part2 + QKV + QK^T,84.1878
+4,1,3,Block3 softmax,23.9545
+4,1,4,Block4 softmax*V + Wo + LN1 part1,306.316
+4,1,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.069724
+4,1,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.846
+4,1,7,Block5 GeLU nonlinear (MPC cmp/mux),3.38536
+4,1,8,FFN2 bridge + residual + next LN part1,112.108
+4,2,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0577178
+4,2,2,Block2 LN part2 + QKV + QK^T,83.9383
+4,2,3,Block3 softmax,23.8381
+4,2,4,Block4 softmax*V + Wo + LN1 part1,306.225
+4,2,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0605293
+4,2,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.178
+4,2,7,Block5 GeLU nonlinear (MPC cmp/mux),3.34705
+4,2,8,FFN2 bridge + residual + next LN part1,112.587
+4,3,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0628476
+4,3,2,Block2 LN part2 + QKV + QK^T,83.7369
+4,3,3,Block3 softmax,23.9167
+4,3,4,Block4 softmax*V + Wo + LN1 part1,306.119
+4,3,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0592129
+4,3,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.29
+4,3,7,Block5 GeLU nonlinear (MPC cmp/mux),3.38891
+4,3,8,FFN2 bridge + residual + next LN part1,112.307
+4,4,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0658778
+4,4,2,Block2 LN part2 + QKV + QK^T,83.8854
+4,4,3,Block3 softmax,23.7372
+4,4,4,Block4 softmax*V + Wo + LN1 part1,306.297
+4,4,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.059223
+4,4,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.471
+4,4,7,Block5 GeLU nonlinear (MPC cmp/mux),3.36881
+4,4,8,FFN2 bridge + residual + next LN part1,112.736
+4,5,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0634157
+4,5,2,Block2 LN part2 + QKV + QK^T,84.5201
+4,5,3,Block3 softmax,23.8795
+4,5,4,Block4 softmax*V + Wo + LN1 part1,306.232
+4,5,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0716038
+4,5,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.193
+4,5,7,Block5 GeLU nonlinear (MPC cmp/mux),3.36139
+4,5,8,FFN2 bridge + residual + next LN part1,112.449
+4,6,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0691435
+4,6,2,Block2 LN part2 + QKV + QK^T,84.0272
+4,6,3,Block3 softmax,23.8059
+4,6,4,Block4 softmax*V + Wo + LN1 part1,305.865
+4,6,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0730951
+4,6,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.48
+4,6,7,Block5 GeLU nonlinear (MPC cmp/mux),3.33431
+4,6,8,FFN2 bridge + residual + next LN part1,112.207
+4,7,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0629834
+4,7,2,Block2 LN part2 + QKV + QK^T,84.0392
+4,7,3,Block3 softmax,23.81
+4,7,4,Block4 softmax*V + Wo + LN1 part1,306.201
+4,7,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0591066
+4,7,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.101
+4,7,7,Block5 GeLU nonlinear (MPC cmp/mux),3.3431
+4,7,8,FFN2 bridge + residual + next LN part1,112.477
+4,8,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0565761
+4,8,2,Block2 LN part2 + QKV + QK^T,84.3328
+4,8,3,Block3 softmax,23.9408
+4,8,4,Block4 softmax*V + Wo + LN1 part1,306.076
+4,8,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0581524
+4,8,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.11
+4,8,7,Block5 GeLU nonlinear (MPC cmp/mux),3.36538
+4,8,8,FFN2 bridge + residual + next LN part1,112.27
+4,9,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0599814
+4,9,2,Block2 LN part2 + QKV + QK^T,84.2507
+4,9,3,Block3 softmax,23.9555
+4,9,4,Block4 softmax*V + Wo + LN1 part1,306.217
+4,9,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.060479
+4,9,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.594
+4,9,7,Block5 GeLU nonlinear (MPC cmp/mux),3.3709
+4,9,8,FFN2 bridge + residual + next LN part1,112.506
+4,10,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0566375
+4,10,2,Block2 LN part2 + QKV + QK^T,84.5272
+4,10,3,Block3 softmax,23.8687
+4,10,4,Block4 softmax*V + Wo + LN1 part1,305.992
+4,10,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0592895
+4,10,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.603
+4,10,7,Block5 GeLU nonlinear (MPC cmp/mux),3.3532
+4,10,8,FFN2 bridge + residual + next LN part1,112.322
+4,11,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0616972
+4,11,2,Block2 LN part2 + QKV + QK^T,84.0597
+4,11,3,Block3 softmax,23.7963
+4,11,4,Block4 softmax*V + Wo + LN1 part1,306.163
+4,11,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0584227
+4,11,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.298
+4,11,7,Block5 GeLU nonlinear (MPC cmp/mux),3.36955
+4,11,8,FFN2 bridge + residual + next LN part1,112.425
+5,0,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.000728798
+5,0,2,Block2 LN part2 + QKV + QK^T,84.1113
+5,0,3,Block3 softmax,23.9141
+5,0,4,Block4 softmax*V + Wo + LN1 part1,306.453
+5,0,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0614061
+5,0,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.22
+5,0,7,Block5 GeLU nonlinear (MPC cmp/mux),3.3554
+5,0,8,FFN2 bridge + residual + next LN part1,112.24
+5,1,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0649068
+5,1,2,Block2 LN part2 + QKV + QK^T,79.5294
+5,1,3,Block3 softmax,23.8469
+5,1,4,Block4 softmax*V + Wo + LN1 part1,306.894
+5,1,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0589748
+5,1,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.712
+5,1,7,Block5 GeLU nonlinear (MPC cmp/mux),3.38052
+5,1,8,FFN2 bridge + residual + next LN part1,112.273
+5,2,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0580386
+5,2,2,Block2 LN part2 + QKV + QK^T,84.0194
+5,2,3,Block3 softmax,23.7159
+5,2,4,Block4 softmax*V + Wo + LN1 part1,306.077
+5,2,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0573647
+5,2,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.432
+5,2,7,Block5 GeLU nonlinear (MPC cmp/mux),3.39427
+5,2,8,FFN2 bridge + residual + next LN part1,112.267
+5,3,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0590777
+5,3,2,Block2 LN part2 + QKV + QK^T,83.7333
+5,3,3,Block3 softmax,23.9273
+5,3,4,Block4 softmax*V + Wo + LN1 part1,305.689
+5,3,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0598134
+5,3,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.407
+5,3,7,Block5 GeLU nonlinear (MPC cmp/mux),3.37736
+5,3,8,FFN2 bridge + residual + next LN part1,112.134
+5,4,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0581164
+5,4,2,Block2 LN part2 + QKV + QK^T,84.1924
+5,4,3,Block3 softmax,23.9192
+5,4,4,Block4 softmax*V + Wo + LN1 part1,305.611
+5,4,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0609779
+5,4,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.542
+5,4,7,Block5 GeLU nonlinear (MPC cmp/mux),3.33343
+5,4,8,FFN2 bridge + residual + next LN part1,112.593
+5,5,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0587265
+5,5,2,Block2 LN part2 + QKV + QK^T,84.0374
+5,5,3,Block3 softmax,23.8561
+5,5,4,Block4 softmax*V + Wo + LN1 part1,305.702
+5,5,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0680734
+5,5,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.188
+5,5,7,Block5 GeLU nonlinear (MPC cmp/mux),3.40151
+5,5,8,FFN2 bridge + residual + next LN part1,112.587
+5,6,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0583761
+5,6,2,Block2 LN part2 + QKV + QK^T,83.8908
+5,6,3,Block3 softmax,23.8936
+5,6,4,Block4 softmax*V + Wo + LN1 part1,306.63
+5,6,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0609391
+5,6,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.265
+5,6,7,Block5 GeLU nonlinear (MPC cmp/mux),3.36682
+5,6,8,FFN2 bridge + residual + next LN part1,112.556
+5,7,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0657201
+5,7,2,Block2 LN part2 + QKV + QK^T,84.6944
+5,7,3,Block3 softmax,23.8903
+5,7,4,Block4 softmax*V + Wo + LN1 part1,306.181
+5,7,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0643865
+5,7,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.865
+5,7,7,Block5 GeLU nonlinear (MPC cmp/mux),3.36324
+5,7,8,FFN2 bridge + residual + next LN part1,112.423
+5,8,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0579868
+5,8,2,Block2 LN part2 + QKV + QK^T,83.927
+5,8,3,Block3 softmax,24.0432
+5,8,4,Block4 softmax*V + Wo + LN1 part1,305.238
+5,8,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0594809
+5,8,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.463
+5,8,7,Block5 GeLU nonlinear (MPC cmp/mux),3.37558
+5,8,8,FFN2 bridge + residual + next LN part1,112.24
+5,9,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0853192
+5,9,2,Block2 LN part2 + QKV + QK^T,84.2208
+5,9,3,Block3 softmax,23.8062
+5,9,4,Block4 softmax*V + Wo + LN1 part1,306.392
+5,9,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0601281
+5,9,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.3
+5,9,7,Block5 GeLU nonlinear (MPC cmp/mux),3.39401
+5,9,8,FFN2 bridge + residual + next LN part1,112.112
+5,10,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0630051
+5,10,2,Block2 LN part2 + QKV + QK^T,84.3626
+5,10,3,Block3 softmax,23.8224
+5,10,4,Block4 softmax*V + Wo + LN1 part1,306.329
+5,10,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0586707
+5,10,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.174
+5,10,7,Block5 GeLU nonlinear (MPC cmp/mux),3.33863
+5,10,8,FFN2 bridge + residual + next LN part1,112.411
+5,11,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.057596
+5,11,2,Block2 LN part2 + QKV + QK^T,83.9379
+5,11,3,Block3 softmax,23.9047
+5,11,4,Block4 softmax*V + Wo + LN1 part1,305.738
+5,11,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0644769
+5,11,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.398
+5,11,7,Block5 GeLU nonlinear (MPC cmp/mux),3.34671
+5,11,8,FFN2 bridge + residual + next LN part1,112.236
+6,0,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.000730993
+6,0,2,Block2 LN part2 + QKV + QK^T,81.5594
+6,0,3,Block3 softmax,23.9673
+6,0,4,Block4 softmax*V + Wo + LN1 part1,309.767
+6,0,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0622638
+6,0,6,Block5 LN1 part2 + FFN1 + GeLU poly,148.36
+6,0,7,Block5 GeLU nonlinear (MPC cmp/mux),3.38834
+6,0,8,FFN2 bridge + residual + next LN part1,112.756
+6,1,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0571986
+6,1,2,Block2 LN part2 + QKV + QK^T,84.1205
+6,1,3,Block3 softmax,23.8492
+6,1,4,Block4 softmax*V + Wo + LN1 part1,306.309
+6,1,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0683605
+6,1,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.607
+6,1,7,Block5 GeLU nonlinear (MPC cmp/mux),3.36212
+6,1,8,FFN2 bridge + residual + next LN part1,112.937
+6,2,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0600212
+6,2,2,Block2 LN part2 + QKV + QK^T,83.6779
+6,2,3,Block3 softmax,23.7314
+6,2,4,Block4 softmax*V + Wo + LN1 part1,308.752
+6,2,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0584986
+6,2,6,Block5 LN1 part2 + FFN1 + GeLU poly,149.128
+6,2,7,Block5 GeLU nonlinear (MPC cmp/mux),3.39865
+6,2,8,FFN2 bridge + residual + next LN part1,112.306
+6,3,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0607041
+6,3,2,Block2 LN part2 + QKV + QK^T,83.9437
+6,3,3,Block3 softmax,23.9192
+6,3,4,Block4 softmax*V + Wo + LN1 part1,305.847
+6,3,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0625738
+6,3,6,Block5 LN1 part2 + FFN1 + GeLU poly,148.135
+6,3,7,Block5 GeLU nonlinear (MPC cmp/mux),3.40841
+6,3,8,FFN2 bridge + residual + next LN part1,112.406
+6,4,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0673093
+6,4,2,Block2 LN part2 + QKV + QK^T,84.109
+6,4,3,Block3 softmax,23.8315
+6,4,4,Block4 softmax*V + Wo + LN1 part1,307.505
+6,4,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0601726
+6,4,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.359
+6,4,7,Block5 GeLU nonlinear (MPC cmp/mux),3.34238
+6,4,8,FFN2 bridge + residual + next LN part1,112.411
+6,5,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0671473
+6,5,2,Block2 LN part2 + QKV + QK^T,83.7921
+6,5,3,Block3 softmax,23.9699
+6,5,4,Block4 softmax*V + Wo + LN1 part1,306.5
+6,5,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0646224
+6,5,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.312
+6,5,7,Block5 GeLU nonlinear (MPC cmp/mux),3.32509
+6,5,8,FFN2 bridge + residual + next LN part1,112.638
+6,6,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0653396
+6,6,2,Block2 LN part2 + QKV + QK^T,83.6557
+6,6,3,Block3 softmax,23.8007
+6,6,4,Block4 softmax*V + Wo + LN1 part1,307.463
+6,6,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0582659
+6,6,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.782
+6,6,7,Block5 GeLU nonlinear (MPC cmp/mux),3.32853
+6,6,8,FFN2 bridge + residual + next LN part1,113.015
+6,7,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0573341
+6,7,2,Block2 LN part2 + QKV + QK^T,83.8806
+6,7,3,Block3 softmax,23.9193
+6,7,4,Block4 softmax*V + Wo + LN1 part1,306.095
+6,7,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0652042
+6,7,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.861
+6,7,7,Block5 GeLU nonlinear (MPC cmp/mux),3.35043
+6,7,8,FFN2 bridge + residual + next LN part1,112.669
+6,8,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0607044
+6,8,2,Block2 LN part2 + QKV + QK^T,83.9762
+6,8,3,Block3 softmax,23.9372
+6,8,4,Block4 softmax*V + Wo + LN1 part1,306.478
+6,8,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0604225
+6,8,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.44
+6,8,7,Block5 GeLU nonlinear (MPC cmp/mux),3.33114
+6,8,8,FFN2 bridge + residual + next LN part1,112.437
+6,9,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0596883
+6,9,2,Block2 LN part2 + QKV + QK^T,83.9703
+6,9,3,Block3 softmax,23.8908
+6,9,4,Block4 softmax*V + Wo + LN1 part1,307.989
+6,9,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0580884
+6,9,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.683
+6,9,7,Block5 GeLU nonlinear (MPC cmp/mux),3.35836
+6,9,8,FFN2 bridge + residual + next LN part1,112.646
+6,10,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0567816
+6,10,2,Block2 LN part2 + QKV + QK^T,83.7353
+6,10,3,Block3 softmax,23.8919
+6,10,4,Block4 softmax*V + Wo + LN1 part1,306.29
+6,10,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0625
+6,10,6,Block5 LN1 part2 + FFN1 + GeLU poly,148.76
+6,10,7,Block5 GeLU nonlinear (MPC cmp/mux),3.39902
+6,10,8,FFN2 bridge + residual + next LN part1,112.547
+6,11,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0572801
+6,11,2,Block2 LN part2 + QKV + QK^T,84.0164
+6,11,3,Block3 softmax,23.8314
+6,11,4,Block4 softmax*V + Wo + LN1 part1,306.469
+6,11,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0588344
+6,11,6,Block5 LN1 part2 + FFN1 + GeLU poly,148.02
+6,11,7,Block5 GeLU nonlinear (MPC cmp/mux),3.34955
+6,11,8,FFN2 bridge + residual + next LN part1,112.907
+7,0,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.000734928
+7,0,2,Block2 LN part2 + QKV + QK^T,84.7291
+7,0,3,Block3 softmax,24.2068
+7,0,4,Block4 softmax*V + Wo + LN1 part1,312.613
+7,0,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0604972
+7,0,6,Block5 LN1 part2 + FFN1 + GeLU poly,146.977
+7,0,7,Block5 GeLU nonlinear (MPC cmp/mux),3.35192
+7,0,8,FFN2 bridge + residual + next LN part1,112.472
+7,1,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0582865
+7,1,2,Block2 LN part2 + QKV + QK^T,83.6575
+7,1,3,Block3 softmax,23.7436
+7,1,4,Block4 softmax*V + Wo + LN1 part1,305.873
+7,1,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0590407
+7,1,6,Block5 LN1 part2 + FFN1 + GeLU poly,146.965
+7,1,7,Block5 GeLU nonlinear (MPC cmp/mux),3.37746
+7,1,8,FFN2 bridge + residual + next LN part1,112.359
+7,2,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0574074
+7,2,2,Block2 LN part2 + QKV + QK^T,83.897
+7,2,3,Block3 softmax,23.8066
+7,2,4,Block4 softmax*V + Wo + LN1 part1,306.895
+7,2,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0604681
+7,2,6,Block5 LN1 part2 + FFN1 + GeLU poly,146.993
+7,2,7,Block5 GeLU nonlinear (MPC cmp/mux),3.33072
+7,2,8,FFN2 bridge + residual + next LN part1,112.298
+7,3,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0600284
+7,3,2,Block2 LN part2 + QKV + QK^T,79.3481
+7,3,3,Block3 softmax,23.8442
+7,3,4,Block4 softmax*V + Wo + LN1 part1,305.756
+7,3,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0596744
+7,3,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.334
+7,3,7,Block5 GeLU nonlinear (MPC cmp/mux),3.34353
+7,3,8,FFN2 bridge + residual + next LN part1,112.468
+7,4,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0568698
+7,4,2,Block2 LN part2 + QKV + QK^T,83.9798
+7,4,3,Block3 softmax,23.9781
+7,4,4,Block4 softmax*V + Wo + LN1 part1,306.313
+7,4,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0641648
+7,4,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.36
+7,4,7,Block5 GeLU nonlinear (MPC cmp/mux),3.35048
+7,4,8,FFN2 bridge + residual + next LN part1,112.173
+7,5,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0585194
+7,5,2,Block2 LN part2 + QKV + QK^T,84.2709
+7,5,3,Block3 softmax,23.8803
+7,5,4,Block4 softmax*V + Wo + LN1 part1,305.929
+7,5,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.062412
+7,5,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.437
+7,5,7,Block5 GeLU nonlinear (MPC cmp/mux),3.34817
+7,5,8,FFN2 bridge + residual + next LN part1,112.595
+7,6,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0636279
+7,6,2,Block2 LN part2 + QKV + QK^T,84.3795
+7,6,3,Block3 softmax,23.8105
+7,6,4,Block4 softmax*V + Wo + LN1 part1,306.375
+7,6,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0581461
+7,6,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.377
+7,6,7,Block5 GeLU nonlinear (MPC cmp/mux),3.35933
+7,6,8,FFN2 bridge + residual + next LN part1,112.151
+7,7,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0605047
+7,7,2,Block2 LN part2 + QKV + QK^T,83.8133
+7,7,3,Block3 softmax,23.7914
+7,7,4,Block4 softmax*V + Wo + LN1 part1,306.396
+7,7,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.056336
+7,7,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.785
+7,7,7,Block5 GeLU nonlinear (MPC cmp/mux),3.39725
+7,7,8,FFN2 bridge + residual + next LN part1,112.459
+7,8,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0715144
+7,8,2,Block2 LN part2 + QKV + QK^T,84.2672
+7,8,3,Block3 softmax,23.8112
+7,8,4,Block4 softmax*V + Wo + LN1 part1,306.596
+7,8,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0679748
+7,8,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.337
+7,8,7,Block5 GeLU nonlinear (MPC cmp/mux),3.34758
+7,8,8,FFN2 bridge + residual + next LN part1,112.524
+7,9,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0661585
+7,9,2,Block2 LN part2 + QKV + QK^T,84.3137
+7,9,3,Block3 softmax,23.8348
+7,9,4,Block4 softmax*V + Wo + LN1 part1,305.726
+7,9,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0589519
+7,9,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.324
+7,9,7,Block5 GeLU nonlinear (MPC cmp/mux),3.39487
+7,9,8,FFN2 bridge + residual + next LN part1,112.881
+7,10,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0698257
+7,10,2,Block2 LN part2 + QKV + QK^T,84.8688
+7,10,3,Block3 softmax,23.9361
+7,10,4,Block4 softmax*V + Wo + LN1 part1,305.778
+7,10,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0576963
+7,10,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.347
+7,10,7,Block5 GeLU nonlinear (MPC cmp/mux),3.33457
+7,10,8,FFN2 bridge + residual + next LN part1,112.7
+7,11,1,Block1 pre-QKV LN nonlinear (MPC rsqrt),0.0639565
+7,11,2,Block2 LN part2 + QKV + QK^T,84.0013
+7,11,3,Block3 softmax,23.8226
+7,11,4,Block4 softmax*V + Wo + LN1 part1,305.814
+7,11,5,Block4/5 LN1 nonlinear (MPC rsqrt),0.0632278
+7,11,6,Block5 LN1 part2 + FFN1 + GeLU poly,147.782
+7,11,7,Block5 GeLU nonlinear (MPC cmp/mux),3.38578
+7,11,8,FFN2 bridge + residual + next LN part1,112.178

@@ -1,0 +1,14 @@
+direction,bitwidth_or_bit_out,s_in,s_out,count,per_completed_sample_avg
+ckks_to_mpc,20,40,11,96,12.0
+ckks_to_mpc,30,36,13,288,36.0
+ckks_to_mpc,30,38,13,96,12.0
+ckks_to_mpc,30,52,13,96,12.0
+ckks_to_mpc,30,60,13,192,24.0
+ckks_to_mpc,40,34,20,96,12.0
+ckks_to_mpc,40,56,20,96,12.0
+mpc_to_ckks,20,11,40,96,12.0
+mpc_to_ckks,26,10,44,192,24.0
+mpc_to_ckks,30,13,43,192,24.0
+mpc_to_ckks,30,13,46,288,36.0
+mpc_to_ckks,30,13,52,96,12.0
+mpc_to_ckks,30,13,78,96,12.0

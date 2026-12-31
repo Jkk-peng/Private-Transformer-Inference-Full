@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="380" viewBox="0 0 980 380">
+<style>text{font-family:Arial,Helvetica,sans-serif;font-size:12px}.title{font-size:18px;font-weight:700}.grid{stroke:#ddd;stroke-width:1}.axis{stroke:#333;stroke-width:1}</style>
+<text class="title" x="60" y="28">Logit Error By Completed Sample</text>
+<line class="grid" x1="60" y1="315.0" x2="950" y2="315.0"/>
+<text x="8" y="319.0">0</text>
+<line class="grid" x1="60" y1="262.0" x2="950" y2="262.0"/>
+<text x="8" y="266.0">0</text>
+<line class="grid" x1="60" y1="209.0" x2="950" y2="209.0"/>
+<text x="8" y="213.0">0</text>
+<line class="grid" x1="60" y1="156.0" x2="950" y2="156.0"/>
+<text x="8" y="160.0">0</text>
+<line class="grid" x1="60" y1="103.0" x2="950" y2="103.0"/>
+<text x="8" y="107.0">1</text>
+<line class="grid" x1="60" y1="50.0" x2="950" y2="50.0"/>
+<text x="8" y="54.0">1</text>
+<line class="axis" x1="60" y1="50" x2="60" y2="315"/>
+<line class="axis" x1="60" y1="315" x2="950" y2="315"/>
+<rect x="60" y="352" width="14" height="14" fill="#2563eb"/>
+<text x="80" y="364">RMSE</text>
+<rect x="78.5" y="98.4" width="31.5" height="216.6" fill="#2563eb"/>
+<rect x="189.8" y="112.3" width="31.5" height="202.7" fill="#2563eb"/>
+<rect x="301.0" y="105.8" width="31.5" height="209.2" fill="#2563eb"/>
+<rect x="412.3" y="72.5" width="31.5" height="242.5" fill="#2563eb"/>
+<rect x="523.5" y="175.8" width="31.5" height="139.2" fill="#2563eb"/>
+<rect x="634.8" y="103.9" width="31.5" height="211.1" fill="#2563eb"/>
+<rect x="746.0" y="271.9" width="31.5" height="43.1" fill="#2563eb"/>
+<rect x="857.3" y="111.5" width="31.5" height="203.5" fill="#2563eb"/>
+<rect x="180" y="352" width="14" height="14" fill="#16a34a"/>
+<text x="200" y="364">max_abs</text>
+<rect x="115.6" y="61.7" width="31.5" height="253.3" fill="#16a34a"/>
+<rect x="226.9" y="80.3" width="31.5" height="234.7" fill="#16a34a"/>
+<rect x="338.1" y="96.8" width="31.5" height="218.2" fill="#16a34a"/>
+<rect x="449.4" y="50.0" width="31.5" height="265.0" fill="#16a34a"/>
+<rect x="560.6" y="145.8" width="31.5" height="169.2" fill="#16a34a"/>
+<rect x="671.9" y="96.3" width="31.5" height="218.7" fill="#16a34a"/>
+<rect x="783.1" y="254.0" width="31.5" height="61.0" fill="#16a34a"/>
+<rect x="894.4" y="83.4" width="31.5" height="231.6" fill="#16a34a"/>
+<text text-anchor="middle" x="115.6" y="333">id0</text>
+<text text-anchor="middle" x="226.9" y="333">id1</text>
+<text text-anchor="middle" x="338.1" y="333">id2</text>
+<text text-anchor="middle" x="449.4" y="333">id3</text>
+<text text-anchor="middle" x="560.6" y="333">id4</text>
+<text text-anchor="middle" x="671.9" y="333">id5</text>
+<text text-anchor="middle" x="783.1" y="333">id6</text>
+<text text-anchor="middle" x="894.4" y="333">id7</text>
+</svg>

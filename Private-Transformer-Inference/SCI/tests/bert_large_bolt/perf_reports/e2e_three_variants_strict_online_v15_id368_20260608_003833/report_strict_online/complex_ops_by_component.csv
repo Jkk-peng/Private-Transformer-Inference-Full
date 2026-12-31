@@ -1,0 +1,28 @@
+variant,step,component,source,num_rows,num_rot,num_ct_pt,num_ct_ct,num_cmul_rescale_chain,num_coeff_masks_no_rescale,num_rescale,layer_count,num_rot_per_layer,num_ct_pt_per_layer,num_ct_ct_per_layer,num_cmul_rescale_chain_per_layer,num_coeff_masks_no_rescale_per_layer,num_rescale_per_layer
+legacy_deg4,step2,QK matmulcc,instrumented_log,12,12072.0,0.0,12288.0,9108.0,0.0,0.0,12,1006.0,0.0,1024.0,759.0,0.0,0.0
+legacy_deg4,step4,softmax*V matmulcc,instrumented_log,12,16104.0,0.0,24576.0,6240.0,0.0,0.0,12,1342.0,0.0,2048.0,520.0,0.0,0.0
+legacy_deg4,step4,diag-to-column repack,instrumented_log,12,17856.0,0.0,0.0,72.0,18144.0,0.0,12,1488.0,0.0,0.0,6.0,1512.0,0.0
+legacy_deg4,step4,Wo BSGS ct-pt,instrumented_log,12,1584.0,55296.0,0.0,0.0,0.0,0.0,12,132.0,4608.0,0.0,0.0,0.0,0.0
+legacy_deg4,step2,Q/K/V ct-pt BSGS,static_count_from_code,12,2592.0,165888.0,0.0,0.0,0.0,10368.0,12,216.0,13824.0,0.0,0.0,0.0,864.0
+legacy_deg4,step3,Softmax HE exp degree-2^n chain,static_count_from_code,12,0.0,144.0,864.0,0.0,0.0,1008.0,12,0.0,12.0,72.0,0.0,0.0,84.0
+legacy_deg4,step6,FFN1 column-major BSGS ct-pt,static_count_from_code,12,3096.0,221184.0,0.0,0.0,0.0,288.0,12,258.0,18432.0,0.0,0.0,0.0,24.0
+legacy_deg4,step6,GeLU degree-4 two-branch polynomial,static_count_from_code,12,0.0,2304.0,864.0,0.0,0.0,3168.0,12,0.0,192.0,72.0,0.0,0.0,264.0
+legacy_deg4,step8,FFN2 column-major BSGS ct-pt,static_count_from_code,12,4824.0,221184.0,0.0,0.0,0.0,0.0,12,402.0,18432.0,0.0,0.0,0.0,0.0
+legacy_deg4,step8,next Block1 LN_part1 mean/variance,static_count_from_code,12,1008.0,156.0,72.0,0.0,0.0,72.0,12,84.0,13.0,6.0,0.0,0.0,6.0
+heopt_deg4,step2,QK matmulcc,instrumented_log,12,15132.0,0.0,24576.0,15336.0,0.0,0.0,12,1261.0,0.0,2048.0,1278.0,0.0,0.0
+heopt_deg4,step4,softmax*V matmulcc,instrumented_log,12,23196.0,0.0,49152.0,1536.0,20904.0,0.0,12,1933.0,0.0,4096.0,128.0,1742.0,0.0
+heopt_deg4,step2,Q/K/V ct-pt BSGS,static_count_from_code,12,2592.0,165888.0,0.0,0.0,0.0,144.0,12,216.0,13824.0,0.0,0.0,0.0,12.0
+heopt_deg4,step3,Softmax HE exp degree-2^n chain,static_count_from_code,12,0.0,144.0,864.0,0.0,0.0,864.0,12,0.0,12.0,72.0,0.0,0.0,72.0
+heopt_deg4,step6,FFN1 column-major BSGS ct-pt,static_count_from_code,12,3096.0,221184.0,0.0,0.0,0.0,288.0,12,258.0,18432.0,0.0,0.0,0.0,24.0
+heopt_deg4,step6,GeLU degree-4 two-branch polynomial,static_count_from_code,12,0.0,2304.0,864.0,0.0,0.0,864.0,12,0.0,192.0,72.0,0.0,0.0,72.0
+heopt_deg4,step8,FFN2 column-major BSGS ct-pt,static_count_from_code,12,4824.0,221184.0,0.0,0.0,0.0,0.0,12,402.0,18432.0,0.0,0.0,0.0,0.0
+heopt_deg4,step8,next Block1 LN_part1 mean/variance,static_count_from_code,12,1008.0,156.0,72.0,0.0,0.0,72.0,12,84.0,13.0,6.0,0.0,0.0,6.0
+heopt_layerwise,step2,QK matmulcc,instrumented_log,12,15132.0,0.0,24576.0,15336.0,0.0,0.0,12,1261.0,0.0,2048.0,1278.0,0.0,0.0
+heopt_layerwise,step4,softmax*V matmulcc,instrumented_log,12,23196.0,0.0,49152.0,1536.0,20904.0,0.0,12,1933.0,0.0,4096.0,128.0,1742.0,0.0
+heopt_layerwise,step2,Q/K/V ct-pt BSGS,static_count_from_code,12,2592.0,165888.0,0.0,0.0,0.0,144.0,12,216.0,13824.0,0.0,0.0,0.0,12.0
+heopt_layerwise,step3,Softmax HE exp degree-2^n chain,static_count_from_code,12,0.0,144.0,864.0,0.0,0.0,864.0,12,0.0,12.0,72.0,0.0,0.0,72.0
+heopt_layerwise,step6,FFN1 column-major BSGS ct-pt,static_count_from_code,12,3096.0,221184.0,0.0,0.0,0.0,288.0,12,258.0,18432.0,0.0,0.0,0.0,24.0
+heopt_layerwise,step6,GeLU degree-1 exact two-branch polynomial,static_count_from_code_degree_aware,11,0.0,528.0,0.0,0.0,0.0,528.0,11,0.0,48.0,0.0,0.0,0.0,48.0
+heopt_layerwise,step8,FFN2 column-major BSGS ct-pt,static_count_from_code,12,4824.0,221184.0,0.0,0.0,0.0,0.0,12,402.0,18432.0,0.0,0.0,0.0,0.0
+heopt_layerwise,step8,next Block1 LN_part1 mean/variance,static_count_from_code,12,1008.0,156.0,72.0,0.0,0.0,72.0,12,84.0,13.0,6.0,0.0,0.0,6.0
+heopt_layerwise,step6,GeLU degree-4 two-branch polynomial,static_count_from_code,1,0.0,192.0,72.0,0.0,0.0,72.0,1,0.0,192.0,72.0,0.0,0.0,72.0

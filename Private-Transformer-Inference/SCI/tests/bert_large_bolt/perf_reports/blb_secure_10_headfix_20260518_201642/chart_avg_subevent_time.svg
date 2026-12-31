@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="345" viewBox="0 0 920 345">
+<style>text{font-family:Arial,Helvetica,sans-serif;font-size:12px} .title{font-size:18px;font-weight:700}.axis{fill:#555}.bar{fill:#3b82f6}.grid{stroke:#ddd;stroke-width:1}</style>
+<text class="title" x="255" y="26">Average Time By Parsed Sub-Event</text>
+<line class="grid" x1="255.0" y1="40" x2="255.0" y2="305"/>
+<text class="axis" x="239.0" y="327">0</text>
+<line class="grid" x1="380.0" y1="40" x2="380.0" y2="305"/>
+<text class="axis" x="364.0" y="327">53</text>
+<line class="grid" x1="505.0" y1="40" x2="505.0" y2="305"/>
+<text class="axis" x="489.0" y="327">106</text>
+<line class="grid" x1="630.0" y1="40" x2="630.0" y2="305"/>
+<text class="axis" x="614.0" y="327">159</text>
+<line class="grid" x1="755.0" y1="40" x2="755.0" y2="305"/>
+<text class="axis" x="739.0" y="327">213</text>
+<line class="grid" x1="880.0" y1="40" x2="880.0" y2="305"/>
+<text class="axis" x="864.0" y="327">266</text>
+<text x="8" y="65">block4_reported</text>
+<rect class="bar" x="255" y="53" width="625.0" height="16" rx="2"/>
+<text x="885.0" y="65">265.82</text>
+<text x="8" y="93">block2_reported</text>
+<rect class="bar" x="255" y="81" width="91.9" height="16" rx="2"/>
+<text x="351.9" y="93">39.08</text>
+<text x="8" y="121">attention_total</text>
+<rect class="bar" x="255" y="109" width="85.7" height="16" rx="2"/>
+<text x="345.7" y="121">36.43</text>
+<text x="8" y="149">softmax_power_exp</text>
+<rect class="bar" x="255" y="137" width="45.7" height="16" rx="2"/>
+<text x="305.7" y="149">19.44</text>
+<text x="8" y="177">attention_part1</text>
+<rect class="bar" x="255" y="165" width="27.4" height="16" rx="2"/>
+<text x="287.4" y="177">11.64</text>
+<text x="8" y="205">head_wall</text>
+<rect class="bar" x="255" y="193" width="10.9" height="16" rx="2"/>
+<text x="270.9" y="205">4.63</text>
+<text x="8" y="233">softmax_recip_lut</text>
+<rect class="bar" x="255" y="221" width="8.4" height="16" rx="2"/>
+<text x="268.4" y="233">3.55</text>
+<text x="8" y="261">gelu_nonlinear_threaded</text>
+<rect class="bar" x="255" y="249" width="7.9" height="16" rx="2"/>
+<text x="267.9" y="261">3.36</text>
+<text x="8" y="289">softmax_exp_data</text>
+<rect class="bar" x="255" y="277" width="0.8" height="16" rx="2"/>
+<text x="260.8" y="289">0.33</text>
+<text class="axis" x="543.5" y="341">seconds</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="317" viewBox="0 0 920 317">
+<style>text{font-family:Arial,Helvetica,sans-serif;font-size:12px} .title{font-size:18px;font-weight:700}.axis{fill:#555}.bar{fill:#3b82f6}.grid{stroke:#ddd;stroke-width:1}</style>
+<text class="title" x="255" y="26">Average Time By Driver Step</text>
+<line class="grid" x1="255.0" y1="40" x2="255.0" y2="277"/>
+<text class="axis" x="239.0" y="299">0</text>
+<line class="grid" x1="380.0" y1="40" x2="380.0" y2="277"/>
+<text class="axis" x="364.0" y="299">61</text>
+<line class="grid" x1="505.0" y1="40" x2="505.0" y2="277"/>
+<text class="axis" x="489.0" y="299">123</text>
+<line class="grid" x1="630.0" y1="40" x2="630.0" y2="277"/>
+<text class="axis" x="614.0" y="299">184</text>
+<line class="grid" x1="755.0" y1="40" x2="755.0" y2="277"/>
+<text class="axis" x="739.0" y="299">245</text>
+<line class="grid" x1="880.0" y1="40" x2="880.0" y2="277"/>
+<text class="axis" x="864.0" y="299">306</text>
+<text x="8" y="65">step1 Block1 pre-QKV LN nonlinear (MPC rsqrt)</text>
+<rect class="bar" x="255" y="53" width="0.1" height="16" rx="2"/>
+<text x="260.1" y="65">0.06</text>
+<text x="8" y="93">step2 Block2 LN part2 + QKV + QK^T</text>
+<rect class="bar" x="255" y="81" width="170.3" height="16" rx="2"/>
+<text x="430.3" y="93">83.52</text>
+<text x="8" y="121">step3 Block3 softmax</text>
+<rect class="bar" x="255" y="109" width="48.7" height="16" rx="2"/>
+<text x="308.7" y="121">23.86</text>
+<text x="8" y="149">step4 Block4 softmax*V + Wo + LN1 part1</text>
+<rect class="bar" x="255" y="137" width="625.0" height="16" rx="2"/>
+<text x="885.0" y="149">306.48</text>
+<text x="8" y="177">step5 Block4/5 LN1 nonlinear (MPC rsqrt)</text>
+<rect class="bar" x="255" y="165" width="0.1" height="16" rx="2"/>
+<text x="260.1" y="177">0.06</text>
+<text x="8" y="205">step6 Block5 LN1 part2 + FFN1 + GeLU poly</text>
+<rect class="bar" x="255" y="193" width="300.9" height="16" rx="2"/>
+<text x="560.9" y="205">147.53</text>
+<text x="8" y="233">step7 Block5 GeLU nonlinear (MPC cmp/mux)</text>
+<rect class="bar" x="255" y="221" width="6.9" height="16" rx="2"/>
+<text x="266.9" y="233">3.37</text>
+<text x="8" y="261">step8 FFN2 bridge + residual + next LN part1</text>
+<rect class="bar" x="255" y="249" width="229.4" height="16" rx="2"/>
+<text x="489.4" y="261">112.48</text>
+<text class="axis" x="543.5" y="313">seconds</text>
+</svg>
